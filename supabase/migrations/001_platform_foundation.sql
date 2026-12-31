@@ -1017,7 +1017,6 @@ grant select on public.business_invitations
   to authenticated;
 
 -- Disable direct staff creation; invitations will control onboarding.
-
 -- =====================================================
 -- END SECTION 10
 -- =====================================================
